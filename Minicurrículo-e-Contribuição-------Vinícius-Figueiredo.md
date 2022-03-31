@@ -4,3 +4,5 @@ Atualmente sou um estudante universitário em busca de estágio! estou finalizan
 
 
 Contribuição Individual: 
+
+![Untitled](https://user-images.githubusercontent.com/89232973/161167441-dafb97f3-72f3-4fc7-817d-5b28127fc228.png)
