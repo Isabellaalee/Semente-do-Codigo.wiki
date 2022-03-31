@@ -5,4 +5,8 @@ Atualmente sou um estudante universitário em busca de estágio! estou finalizan
 
 Contribuição Individual: 
 
-![Untitled](https://user-images.githubusercontent.com/89232973/161167441-dafb97f3-72f3-4fc7-817d-5b28127fc228.png)
+Diagrama de Casos de Uso: https://drive.google.com/file/d/1ev3K-mYOpwQJrI17xdvZUoqNLbAfOZCp/view?usp=sharing
+
+Contribuição: Especificação dos Casos de Uso: https://docs.google.com/document/d/1aeUb1uu__4B5Lp7S1bQibZccq7dkG7bC/edit?usp=sharing&ouid=115216966859408575223&rtpof=true&sd=true
+
+Contribuição: Protótipo em Figma: https://drive.google.com/file/d/1RTpXMGpm4IgAmikmbta-JR6Y2nGAtVG_/view?usp=sharing
