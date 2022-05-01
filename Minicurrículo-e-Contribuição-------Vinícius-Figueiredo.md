@@ -9,3 +9,5 @@ Contribuição Individual: Vinícius Figueiredo da Cruz // TIA: 32148801
 Contribuição: Especificação dos Casos de Uso: https://docs.google.com/document/d/1aeUb1uu__4B5Lp7S1bQibZccq7dkG7bC/edit?usp=sharing&ouid=115216966859408575223&rtpof=true&sd=true
 
 Contribuição: Protótipo em Figma: https://drive.google.com/file/d/1RTpXMGpm4IgAmikmbta-JR6Y2nGAtVG_/view?usp=sharing
+
+Diagrama de sequência: https://drive.google.com/file/d/1wWDXDRg6eYGHKmEih96t4rBjFIPVqTN7/view?usp=sharing
