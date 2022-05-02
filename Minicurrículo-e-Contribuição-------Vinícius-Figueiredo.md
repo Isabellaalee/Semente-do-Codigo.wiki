@@ -1,6 +1,6 @@
 Vinícius Figueiredo, 18 anos!
 
-Atualmente sou um estudante universitário em busca de estágio! estou finalizando cursos na área de desenvolvimento WEB, tenho algumas certificações pela UDEMY e DIO, focando em ampliar meus conhecimentos e habilidades. No geral, tentando me capacitar até conseguir o precioso estágio! Gosto de empresas que resolvem problemas atuais, tanto é que viajo pelas novas startups brasileiras e mundiais. Mas também, gosto de ler e estudar sobre tecnologia e suas inovações. - Sistemas de Informação, Universidade Presbiteriana Mackenzie, 3° Semestre.
+Iniciando a minha carreira em busca de vagas de estágio na área da tecnologia da informação. Procuro uma oportunidade de me desenvolver junto ao ambiente de trabalho, seja com desafios, mentorias ou cursos. O foco é desenvolver habilidades e colocar todo o aprendizado em prática com foco e disciplina. O estágio é o caminho perfeito para o meu desenvolvimento, é muito válido conciliar a faculdade com uma rotina de acertos e erros em uma empresa. Procuro sempre ter disposição e vontade de encarar novos desafios, mas também, aberto a mudanças no ambiente. 
 
 
 Contribuição Individual: Vinícius Figueiredo da Cruz // TIA: 32148801
