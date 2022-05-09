@@ -11,3 +11,5 @@ Contribuição: Especificação dos Casos de Uso: https://docs.google.com/docume
 Contribuição: Protótipo em Figma: https://drive.google.com/file/d/1RTpXMGpm4IgAmikmbta-JR6Y2nGAtVG_/view?usp=sharing
 
 Diagrama de sequência (Ocupar Apto): https://drive.google.com/file/d/1wWDXDRg6eYGHKmEih96t4rBjFIPVqTN7/view?usp=sharing
+
+Diagrama de Classes De Projeto: 
