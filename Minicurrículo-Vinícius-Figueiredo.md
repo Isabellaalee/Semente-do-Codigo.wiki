@@ -10,6 +10,6 @@ Contribuição: Especificação dos Casos de Uso: https://docs.google.com/docume
 
 Contribuição: Protótipo em Figma: https://drive.google.com/file/d/1RTpXMGpm4IgAmikmbta-JR6Y2nGAtVG_/view?usp=sharing
 
-Diagrama de sequência (Ocupar Alugueel): https://drive.google.com/file/d/1wWDXDRg6eYGHKmEih96t4rBjFIPVqTN7/view?usp=sharing
+Diagrama de sequência (Ocupar Aluguel): https://drive.google.com/file/d/1wWDXDRg6eYGHKmEih96t4rBjFIPVqTN7/view?usp=sharing
 
 Diagrama de Classes de Projeto: https://drive.google.com/file/d/1q_M3JNUpiCJ9jYbyk8YBOH1M_6_qBddw/view?usp=sharing
