@@ -12,4 +12,6 @@ Contribuição: Protótipo em Figma: https://drive.google.com/file/d/1RTpXMGpm4I
 
 Diagrama de sequência (Ocupar Apto): https://drive.google.com/file/d/1wWDXDRg6eYGHKmEih96t4rBjFIPVqTN7/view?usp=sharing
 
+Diagrama de Classes de Projeto: https://drive.google.com/file/d/1q_M3JNUpiCJ9jYbyk8YBOH1M_6_qBddw/view?usp=sharing
+
 Diagrama de Classes De Projeto: 
