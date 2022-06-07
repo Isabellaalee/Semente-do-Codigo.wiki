@@ -13,5 +13,5 @@ Contribuição: Protótipo em Figma: https://drive.google.com/file/d/1RTpXMGpm4I
 
 Diagrama de Classes de Projeto: https://drive.google.com/file/d/1q_M3JNUpiCJ9jYbyk8YBOH1M_6_qBddw/view?usp=sharing
 
-Diagrama de sequência (Ocupa Aluguel): (OBS: Abrir imagem em nova guia e aplicar o zoom)
+Diagrama de sequência (Efetua Reserva:): (OBS: Abrir imagem em nova guia e aplicar o zoom)
 ![Diagrama de Sequência DSI-II drawio](https://user-images.githubusercontent.com/89232973/172262084-fa582990-4e50-4ee4-a396-bc1f353d0dea.png)
